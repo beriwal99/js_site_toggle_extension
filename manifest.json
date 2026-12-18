@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "JavaScript Site Toggle",
+  "version": "1.0.0",
+  "description": "Enable or disable JavaScript for the current website.",
+
+  "permissions": [
+    "contentSettings",
+    "tabs"
+  ],
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "action": {
+    "default_title": "Toggle JavaScript for this website"
+  }
+}
